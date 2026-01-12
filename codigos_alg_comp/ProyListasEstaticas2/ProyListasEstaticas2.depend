@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1750119957 source:c:\users\rgonzales\documents\algo_comp\proylistasestaticas2\main.cpp
+	<iostream>
+	<time.h>
+	<stdio.h>
+	<sys/time.h>
+

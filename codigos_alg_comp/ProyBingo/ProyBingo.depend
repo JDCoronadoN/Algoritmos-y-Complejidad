@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1750721765 source:f:\algoritmos y complejidad\codigos_alg_comp\proybingo\main.cpp
+	<iostream>
+	<set>
+	<sys/time.h>
+	<stdio.h>
+

@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1749689421 source:c:\users\rgonzales\documents\algo_comp\proyectolistaestaticas\main.cpp
+	<iostream>
+	<cstdlib>
+	<ctime>
+

@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1750293996 source:c:\users\rgonzales\documents\algo_comp\listaenlazada\main.cpp
+	<iostream>
+	<time.h>
+	<stdio.h>
+	<sys/time.h>
+	<map>
+
+1750721764 source:f:\algoritmos y complejidad\codigos_alg_comp\listaenlazada\main.cpp
+	<iostream>
+	<time.h>
+	<stdio.h>
+	<sys/time.h>
+	<map>
+
